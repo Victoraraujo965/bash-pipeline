@@ -12,12 +12,14 @@ Pipeline em bash puro que baixa dados públicos, filtra e processa com `awk` e `
 4. Loga cada etapa em `logs/` com data e hora
 
 ## Estrutura
+```
 bash-pipeline/
 ├── script.sh          # pipeline principal
 ├── data/
 │   ├── raw/           # dado bruto baixado
 │   └── processed/     # dado filtrado
 └── logs/              # logs de execução por data
+```
 
 ## Como rodar
 
